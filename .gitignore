@@ -1,0 +1,15 @@
+# Secrets and local environment
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local editor and test artifacts
+.idea/
+.pytest_cache/
+.ruff_cache/
